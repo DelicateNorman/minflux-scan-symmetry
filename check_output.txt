@@ -1,0 +1,18 @@
+projection margin [0.3519288889 +/- 1.12e-11]
+scan 1.6
+sector 0 below [0.05110000 +/- 3e-13] on 4096 intervals
+sector 1 below [0.05110000 +/- 3e-13] on 4096 intervals
+sector 2 below [0.05110000 +/- 3e-13] on 4096 intervals
+sector 3 below [0.05110000 +/- 3e-13] on 4096 intervals
+threefold [0.05232307520301784 +/- 9.4e-21]
+scan 1.9
+sector 0 below [0.02640000 +/- 3e-13] on 4096 intervals
+sector 1 below [0.02640000 +/- 3e-13] on 4096 intervals
+sector 2 below [0.02640000 +/- 3e-13] on 4096 intervals
+sector 3 below [0.02640000 +/- 3e-13] on 4096 intervals
+threefold [0.04368371432214733 +/- 1.40e-18]
+gain at small radii divided by a^8 after normalization
+.1 [6.598327747e-7 +/- 6.07e-18]
+.01 [6.657776881e-7 +/- 1.17e-17]
+.001 [6.65837464e-7 +/- 6.08e-16]
+limit [6.6583806818182e-7 +/- 1.82e-21]
